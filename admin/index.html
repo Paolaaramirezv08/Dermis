@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html lang="es"><head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Administración | Dermis Studio</title>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/admin.css">
+    </head>
+    <body>
+        <aside class="sidebar">
+            <a class="brand" href="/">
+                <span class="brand-mark">D</span>
+                <span>DERMIS <small>STUDIO</small>
+                </span></a>
+                <p class="side-label">ADMINISTRACIÓN</p>
+                <button class="side-link active" data-view="dashboard">▦ &nbsp; Resumen</button>
+                <button class="side-link" data-view="bookings">▣ &nbsp; Turnos</button>
+                <button class="side-link" data-view="patients">♙ &nbsp; Pacientes</button>
+                <button class="side-link" data-view="reviews">☆ &nbsp; Opiniones</button>
+                <button class="side-link" data-view="settings">⚙ &nbsp; Configuración</button>
+               <a class="side-link side-exit" href="/"> ↗ &nbsp; Ver página pública</a>
+                <button class="side-link" id="logout">⇥ &nbsp; Cerrar sesión</button>
+            </aside>
+            <main class="admin-main">
+                <header class="admin-top">
+                    <div>
+                        <small>PANEL DE CONTROL</small>
+                        <h1 id="pageTitle">Resumen general</h1>
+                    </div>
+                    <span class="admin-user">Administración · Demo</span>
+                </header>
+                <div id="adminContent"></div>
+            </main>
+            <script src="js/admin.js"></script>
+        </body>
+    </html>
